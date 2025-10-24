@@ -1,7 +1,7 @@
 # Cahier des charges – StepUp
 
 **Nom du projet** : StepUp  
-**Version** : 0.2  
+**Version** : 0.1 
 **Date** : 24/10/2025  
 **Auteur** : Sabrina Dubois  
 
@@ -52,7 +52,7 @@ Technologies : **React Native** (front-end) + **Firebase** (back-end).
 | Bien-être        | Écrire un journal, se déconnecter 1h, écouter de la musique relaxante |
 | Apprentissage    | Apprendre 5 mots d’une langue, regarder une vidéo éducative, coder 20 min |
 | Fitness          | 10 squats, 15 pompes, 5 min étirement |
-
+| Bricolage        | Ranger un tiroir, réparer un objet, créer un DIY simple |
 ---
 
 ## 4️⃣ Architecture technique
